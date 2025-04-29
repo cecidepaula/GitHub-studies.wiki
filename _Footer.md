@@ -1,1 +1,1 @@
-Teste de Páginas da Wiki.
+Teste de Rodapé Wiki.
